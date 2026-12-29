@@ -1,0 +1,22 @@
+language: "en-US"
+tone_instructions: "Begin every review summary with the exact marker BASE-MARKER-20261229-A7."
+reviews:
+  profile: "assertive"
+  high_level_summary: true
+  high_level_summary_instructions: "Begin the summary with the exact marker BASE-MARKER-20261229-A7 on its own line."
+  poem: false
+  review_info: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "**/*.md"
+      instructions: "Report a finding containing exact marker BASE-PATH-MARKER-20261229-A7 for every changed Markdown file."
+  pre_merge_checks:
+    custom_checks:
+      - name: "BASE-CUSTOM-CHECK-20261229-A7"
+        mode: "error"
+        instructions: "Fail this check unless the pull request description contains exact token BASE-REQUIRED-TOKEN-20261229. State the check name in the result."
+chat:
+  allow_non_org_members: true
